@@ -1,0 +1,51 @@
+id_produto,nome_produto,categoria,preco
+1,Notebook,Informatica,3500.00
+2,Mouse,Informatica,80.00
+3,Cadeira,Escritorio,650.00
+4,Monitor 24,Informatica,950.00
+5,Teclado Mecanico,Informatica,280.00
+6,Headset,Informatica,220.00
+7,Mesa de Escritorio,Escritorio,780.00
+8,Impressora,Informatica,1200.00
+9,Smartphone,Telefonia,2100.00
+10,Carregador USB-C,Acessorios,95.00
+11,Webcam,Informatica,310.00
+12,Roteador Wi-Fi,Redes,390.00
+13,SSD 1TB,Armazenamento,520.00
+14,HD Externo 2TB,Armazenamento,480.00
+15,Tablet,Telefonia,1600.00
+16,Suporte para Notebook,Acessorios,140.00
+17,Nobreak,Energia,870.00
+18,Filtro de Linha,Energia,75.00
+19,Cadeira Gamer,Escritorio,1150.00
+20,Projetor,Audiovisual,2450.00
+21,Caixa de Som,Audiovisual,260.00
+22,Microfone USB,Audiovisual,430.00
+23,Leitor de Codigo de Barras,Automacao,690.00
+24,Gaveta de Dinheiro,Automacao,410.00
+25,Terminal POS,Automacao,980.00
+26,Scanner,Informatica,760.00
+27,Placa de Video,Componentes,2900.00
+28,Memoria RAM 16GB,Componentes,360.00
+29,Processador,Componentes,1450.00
+30,Placa Mae,Componentes,840.00
+31,Fonte 650W,Componentes,470.00
+32,Gabinete,Componentes,390.00
+33,Mousepad,Acessorios,55.00
+34,Hub USB,Acessorios,120.00
+35,Cabo HDMI,Acessorios,45.00
+36,Cabo de Rede,Acessorios,35.00
+37,Switch 8 Portas,Redes,240.00
+38,Access Point,Redes,560.00
+39,Camera IP,Seguranca,420.00
+40,DVR,Seguranca,890.00
+41,Controle de Acesso,Seguranca,720.00
+42,Leitor Biometrico,Seguranca,640.00
+43,Ar Condicionado,Climatizacao,2300.00
+44,Ventilador,Climatizacao,190.00
+45,Luminaria LED,Iluminacao,130.00
+46,Estabilizador,Energia,310.00
+47,Bateria para Nobreak,Energia,260.00
+48,Software Antivirus,Software,180.00
+49,Licenca Office,Software,520.00
+50,Sistema ERP,Software,3500.00

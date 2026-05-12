@@ -1,0 +1,51 @@
+id_cliente,nome_cliente,sexo,cidade,estado
+1,Ana Silva,F,Fortaleza,CE
+2,Carlos Lima,M,Crato,CE
+3,Marina Costa,F,Juazeiro do Norte,CE
+4,Joao Pereira,M,Sobral,CE
+5,Beatriz Rocha,F,Caucaia,CE
+6,Rafael Martins,M,Recife,PE
+7,Juliana Alves,F,Salvador,BA
+8,Pedro Henrique,M,Natal,RN
+9,Camila Souza,F,Teresina,PI
+10,Lucas Ferreira,M,Sao Luis,MA
+11,Fernanda Gomes,F,Joao Pessoa,PB
+12,Gustavo Ribeiro,M,Maceio,AL
+13,Patricia Nunes,F,Aracaju,SE
+14,Diego Moreira,M,Petrolina,PE
+15,Larissa Barros,F,Mossoro,RN
+16,Thiago Araujo,M,Imperatriz,MA
+17,Renata Melo,F,Campina Grande,PB
+18,Felipe Cardoso,M,Parnaiba,PI
+19,Aline Carvalho,F,Feira de Santana,BA
+20,Bruno Teixeira,M,Maracanau,CE
+21,Isabela Duarte,F,Olinda,PE
+22,Marcelo Freitas,M,Lauro de Freitas,BA
+23,Sofia Castro,F,Maranguape,CE
+24,Vitor Santos,M,Paulista,PE
+25,Daniela Monteiro,F,Cabedelo,PB
+26,Andre Lopes,M,Itapipoca,CE
+27,Carolina Batista,F,Arapiraca,AL
+28,Leandro Vieira,M,Jacobina,BA
+29,Priscila Farias,F,Caxias,MA
+30,Henrique Pinto,M,Camocim,CE
+31,Vanessa Correia,F,Caruaru,PE
+32,Samuel Nascimento,M,Barreiras,BA
+33,Monica Reis,F,Iguatu,CE
+34,Eduardo Tavares,M,Patos,PB
+35,Tatiane Moura,F,Floriano,PI
+36,Alexandre Campos,M,Estancia,SE
+37,Leticia Pires,F,Quixada,CE
+38,Caio Fernandes,M,Garanhuns,PE
+39,Natalia Borges,F,Alagoinhas,BA
+40,Ricardo Matos,M,Russas,CE
+41,Helena Dantas,F,Caico,RN
+42,Mateus Cunha,M,Bacabal,MA
+43,Simone Andrade,F,Palmeira dos Indios,AL
+44,Otavio Lima,M,Senhor do Bonfim,BA
+45,Raquel Martins,F,Tiangua,CE
+46,Igor Oliveira,M,Goiana,PE
+47,Debora Sampaio,F,Picos,PI
+48,Murilo Azevedo,M,Propria,SE
+49,Claudia Neves,F,Acopiara,CE
+50,Paulo Mendes,M,Guarabira,PB
